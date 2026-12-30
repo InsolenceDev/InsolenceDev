@@ -1,18 +1,32 @@
 [![Insolence — a pair of arrows, overlapping color swatches, and a QR code that opens Pressmark](banner.svg)](https://insolencedev.github.io/pressmark/)
 
-I build open-source browser tools for files you might hesitate to upload, like bank statements, screenshots and rough drafts. Try a built-in example or use your own files. They stay on your device.
+I build open-source tools for testing AI clients, comparing model outputs and catching API and bundle regressions. Each of the four tools below has a browser demo and a command-line guide.
 
-**[Explore all 19 tools](https://insolencedev.github.io/)** · [Directory source](https://github.com/InsolenceDev/insolencedev.github.io)
+**[Explore all 23 tools](https://insolencedev.github.io/)** · [Directory source](https://github.com/InsolenceDev/insolencedev.github.io)
 
 <a href="https://insolencedev.github.io/">
   <picture>
     <source media="(max-width: 960px)" srcset="tools-mobile.svg">
-    <img alt="19 tools by category. Work 8, Data and AI 5, Media 3, Design 3. Each icon represents one app." src="tools.svg" width="100%">
+    <img alt="23 tools by category. Developer tools 4, Work 8, Data and AI 5, Media 3, Design 3. Each icon represents one app." src="tools.svg" width="100%">
   </picture>
 </a>
 
+## Developer tools
+
+**[Streamstub](https://github.com/InsolenceDev/streamstub) · Test an AI client offline**<br>
+[Replay a rate limit](https://insolencedev.github.io/streamstub/) and step through the retry, chunk by chunk. Export the fixture and [run it against your client](https://github.com/InsolenceDev/streamstub#quick-start) on a local server.
+
+**[Evaldelta](https://github.com/InsolenceDev/evaldelta) · Compare LLM evaluations**<br>
+Both runs have 15 cases. The cheaper one replaces a case and fails three that used to pass. [Inspect the answers](https://insolencedev.github.io/evaldelta/) or [catch the regressions in CI](https://github.com/InsolenceDev/evaldelta#try-a-failing-run).
+
+**[Schemashift](https://github.com/InsolenceDev/schemashift) · Review OpenAPI changes**<br>
+Adding `refunded` to a response can break a client that only accepts three order states. [Find the source line](https://insolencedev.github.io/schemashift/) or [check your own specs](https://github.com/InsolenceDev/schemashift#try-it-locally).
+
+**[Bundletrail](https://github.com/InsolenceDev/bundletrail) · Track JavaScript bundle size**<br>
+One static import shrank the build by 17 bytes but added 53,693 bytes of JavaScript to the initial load. [Follow the import trail](https://insolencedev.github.io/bundletrail/) or [reproduce the change with esbuild](https://github.com/InsolenceDev/bundletrail#reproduce-the-regression).
+
 <details>
-<summary><strong>207 Node.js tests and 19 Chrome suites passed</strong></summary>
+<summary><strong>316 Node.js tests and 23 Chrome suites passed</strong></summary>
 
 Each link opens a GitHub Actions run. The number beside each app counts its Node.js tests. The second column gives one example from each Chrome suite.
 
@@ -20,11 +34,13 @@ Each link opens a GitHub Actions run. The number beside each app counts its Node
 | --- | --- |
 | [Billfold (8)](https://github.com/InsolenceDev/billfold/actions/runs/52600524423) | Page breaks in PDF invoices |
 | [Branchview (8)](https://github.com/InsolenceDev/branchview/actions/runs/52603894584) | Saving a single JSON value |
+| [Bundletrail (19)](https://github.com/InsolenceDev/bundletrail/actions/runs/52697576479) | Tracing a lazy import that became static |
 | [Byteplot (15)](https://github.com/InsolenceDev/byteplot/actions/runs/52640712760) | Reopening a report offline |
 | [Chromatic Proof (9)](https://github.com/InsolenceDev/chromatic-proof/actions/runs/52640690064) | CSS export after a color fix |
 | [Cuecraft (10)](https://github.com/InsolenceDev/cuecraft/actions/runs/52603967791) | SRT and WebVTT downloads |
 | [Daybridge (11)](https://github.com/InsolenceDev/daybridge/actions/runs/52603928471) | Calendar times when clocks go back |
 | [Draftpick (9)](https://github.com/InsolenceDev/draftpick/actions/runs/52635212130) | Merged text in the saved file |
+| [Evaldelta (30)](https://github.com/InsolenceDev/evaldelta/actions/runs/52698841935) | Highlighting a change from 14 to 30 days |
 | [Folioshift (11)](https://github.com/InsolenceDev/folioshift/actions/runs/52636277638) | File contents after renaming |
 | [Inklift (5)](https://github.com/InsolenceDev/inklift/actions/runs/52636295936) | Reading text from a crop |
 | [Keepone (16)](https://github.com/InsolenceDev/keepone/actions/runs/52635268617) | Nested folders in the ZIP |
@@ -34,13 +50,17 @@ Each link opens a GitHub Actions run. The number beside each app counts its Node
 | [Promptloom (7)](https://github.com/InsolenceDev/promptloom/actions/runs/52599335953) | File order in saved prompts |
 | [Queryquay (8)](https://github.com/InsolenceDev/queryquay/actions/runs/52602764521) | 64-bit IDs in CSV exports |
 | [Rowshift (21)](https://github.com/InsolenceDev/rowshift/actions/runs/52640706507) | Keeping the key when swapping files |
+| [Schemashift (38)](https://github.com/InsolenceDev/schemashift/actions/runs/52699511610) | Preserving 64-bit IDs in JSON reports |
 | [Spendline (9)](https://github.com/InsolenceDev/spendline/actions/runs/52599275431) | Saving a single month as CSV |
+| [Streamstub (22)](https://github.com/InsolenceDev/streamstub/actions/runs/52696072512) | Saving a retry fixture after HTTP 429 |
 | [Veilshot (10)](https://github.com/InsolenceDev/veilshot/actions/runs/52635298309) | Every pixel in a redacted PNG |
 | [Wavecut (18)](https://github.com/InsolenceDev/wavecut/actions/runs/52640722964) | Fades and gain across 48,000 samples |
 
+The [directory has its own test run](https://github.com/InsolenceDev/insolencedev.github.io/actions/runs/52698634083) with seven Node.js tests and Chrome checks for search, previews and accessibility.
+
 </details>
 
-## Selected projects
+## Other projects
 
 **[Veilshot](https://insolencedev.github.io/veilshot/) · Screenshot redaction**<br>
 Cover the booking code on a train ticket and save the PNG. To catch gaps at the edges of a redaction, my [browser test](https://github.com/InsolenceDev/veilshot/blob/764daee3e86db4f87f4f492641f9359a1af3543b/scripts/browser.js#L156-L171) checks all 25,088 pixels in a separate 224 × 112 image.
@@ -60,7 +80,7 @@ I adapted [Jam3’s WAV encoder](https://github.com/Experience-Monks/audiobuffer
 - **Python for testing** · [Rowshift’s comparison script](https://github.com/InsolenceDev/rowshift/blob/d8b93ed259e1a12138fcc077a8ff38c72850d7b4/scripts/parity.py#L26-L53) checks my JavaScript port against [csv-diff](https://github.com/simonw/csv-diff) on 500 generated cases.
 
 <details>
-<summary><strong>All 19 repositories and live examples</strong></summary>
+<summary><strong>19 more tools for work, data, media and design</strong></summary>
 
 Each project name links to its code. The link beside it opens a working example.
 
