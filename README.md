@@ -1,17 +1,29 @@
-[![Insolence — Open-source dev & AI tooling · 31 verified tools in Rust, TypeScript, Python and JavaScript](hero.svg)](https://insolencedev.github.io/)
+[![Insolence — Open-source dev & AI tooling · 35 verified tools in Rust, TypeScript, Python and JavaScript](hero.svg)](https://insolencedev.github.io/)
 
-I build open-source tools for guarding AI coding-agent hooks, keeping `.env` and system prompts in sync, animating interfaces with RK4 spring physics, running parallel Git hooks, testing MCP servers and AI clients, packing code into LLM context, profiling agent sessions, and catching API and bundle regressions. Every flagship below ships a zero-telemetry interactive browser studio alongside a local CLI or library guide.
+I build open-source tools for auditing GitHub Actions workflows, catching SQL migration table locks, syncing cross-agent AI rules and MCP configs, inspecting binary hardening and entropy, guarding AI coding-agent hooks, keeping `.env` and system prompts in sync, animating interfaces with RK4 spring physics, running parallel Git hooks, testing MCP servers and AI clients, packing code into LLM context, profiling agent sessions, and catching API and bundle regressions. Every flagship below ships a zero-telemetry interactive browser studio alongside a local CLI or library guide.
 
-**[Explore all 31 tools](https://insolencedev.github.io/)** · [Directory source](https://github.com/InsolenceDev/insolencedev.github.io)
+**[Explore all 35 tools](https://insolencedev.github.io/)** · [Directory source](https://github.com/InsolenceDev/insolencedev.github.io)
 
 <a href="https://insolencedev.github.io/">
   <picture>
     <source media="(max-width: 960px)" srcset="tools-mobile.svg">
-    <img alt="31 tools by category. Developer tools 12, Work 8, Data and AI 5, Media 3, Design 3. Each icon represents one app." src="tools.svg" width="100%">
+    <img alt="35 tools by category. Developer tools 16, Work 8, Data and AI 5, Media 3, Design 3. Each icon represents one app." src="tools.svg" width="100%">
   </picture>
 </a>
 
-## Featured hooks, animations & AI tools
+## Featured security, hooks & AI tools
+
+**[actshield](https://github.com/InsolenceDev/actshield) · GitHub Actions security auditor, attack-path analyzer & safe auto-fixer (Rust)**<br>
+Zero-external-crate Rust auditor (`~633 KiB` binary) checking 12 CI/CD supply-chain rules (`ACT001`–`ACT012`) across `.github/workflows/*.yml` and `action.yml`. On the bundled vulnerable fixture suite, it detects 18 findings (`24/100`, Grade F) and emits 11 deterministic YAML remediation patches (`59/100`, Grade D) while self-dogfooding clean (`100/100`, Grade A), with SARIF 2.1.0, a pre-commit hook, and `InsolenceDev/actshield@v0.1.0`. [Open the Attack-Surface Studio](https://insolencedev.github.io/actshield/) · [Animated demo](https://github.com/InsolenceDev/actshield/blob/main/docs/demo.gif) · [CLI quick start](https://github.com/InsolenceDev/actshield#quick-start) · [v0.1.0 binaries](https://github.com/InsolenceDev/actshield/releases/tag/v0.1.0)
+
+**[miglock](https://github.com/InsolenceDev/miglock) · Multi-dialect SQL migration lock analyzer & zero-downtime rewriter (Rust)**<br>
+Zero-external-crate Rust analyzer (`~383 KiB` binary) for **PostgreSQL**, **MySQL**, and **SQLite** migrations across 14 table-lock rules (`MIG001`–`MIG014`). Models per-statement locks (`ACCESS EXCLUSIVE`, `SHARE`, full table rewrites) — catching 10 blocking statements and 14 hazards in `001_unsafe_billing_pg.sql` and automatically rewriting them into a three-phase Expand → Validate & Backfill → Contract SQL plan, with SARIF 2.1.0 and a pre-commit hook. [Open the Lock-Impact Studio](https://insolencedev.github.io/miglock/) · [Animated demo](https://github.com/InsolenceDev/miglock/blob/main/docs/demo.gif) · [CLI quick start](https://github.com/InsolenceDev/miglock#quick-start) · [v0.1.0 binaries](https://github.com/InsolenceDev/miglock/releases/tag/v0.1.0)
+
+**[rulesmith](https://github.com/InsolenceDev/rulesmith) · Cross-agent AI rules & MCP config drift auditor and JSON↔TOML compiler (TypeScript)**<br>
+Zero-runtime-dependency TypeScript auditor and bi-directional sync CLI covering **6 instruction formats** (`AGENTS.md`, `CLAUDE.md`, `.cursor/rules/*.mdc`, Copilot, `.windsurfrules`, `GEMINI.md`) and **4 MCP config formats** (`.mcp.json`, `.cursor/mcp.json`, Claude Desktop, `.codex/config.toml`). Catches `RS001`–`RS005` rule drift, Cursor `globs:` feature loss, Codex TOML MCP drift, hardcoded `env` secrets, and `o200k` token bloat, with SARIF 2.1.0 and `InsolenceDev/rulesmith@v1`. [Open the Sync Studio](https://insolencedev.github.io/rulesmith/) · [Animated demo](https://github.com/InsolenceDev/rulesmith/blob/main/docs/demo.gif) · [CLI quick start](https://github.com/InsolenceDev/rulesmith#quick-start) · [v1.0.0 release](https://github.com/InsolenceDev/rulesmith/releases/tag/v1.0.0)
+
+**[binshield](https://github.com/InsolenceDev/binshield) · Cross-platform binary hardening, Shannon entropy & release diff gate (Rust)**<br>
+Zero-external-crate Rust analyzer (`~299 KiB` binary) inspecting **PE32/PE32+**, **ELF32/ELF64**, **Mach-O 64 / Universal Fat**, and **WebAssembly (`.wasm`)** for ASLR/DEP/CFG/PIE/RELRO/Canary/CodeSign mitigations, RWX sections, packed entropy (`>= 7.20` bits/byte), and leaked PDB/DWARF/SourceMap paths. `binshield diff` flags a `-76` point regression (`100 A → 24 F`, `.upx0` entropy `7.95`) with SARIF 2.1.0 and a client-side pure-JS drag-and-drop inspector. [Open the Binary Inspector](https://insolencedev.github.io/binshield/) · [Animated demo](https://github.com/InsolenceDev/binshield/blob/main/docs/demo.gif) · [CLI quick start](https://github.com/InsolenceDev/binshield#quick-start) · [v0.1.0 binaries](https://github.com/InsolenceDev/binshield/releases/tag/v0.1.0)
 
 **[hookguard](https://github.com/InsolenceDev/hookguard) · Sub-millisecond safety hook engine for AI coding agents (Rust)**<br>
 Zero-external-crate Rust firewall (`554 KiB` stripped binary) for **Claude Code**, **Codex CLI**, and **Cursor** `PreToolUse` / `PostToolUse` / `Stop` hooks. A token-aware shell and path parser evaluates 24 built-in rules across four security packs (`destructive-shell`, `secret-files`, `exfiltration`, `git-safety`), running the 22-case policy suite in ~2.5 ms (~112 us mean per event) with SARIF 2.1.0 CI output. [Open the Hook Policy Playground](https://insolencedev.github.io/hookguard/) · [Animated demo](https://github.com/InsolenceDev/hookguard/blob/main/docs/demo.gif) · [CLI quick start](https://github.com/InsolenceDev/hookguard#quick-start) · [v0.1.0 binaries](https://github.com/InsolenceDev/hookguard/releases/tag/v0.1.0)
@@ -49,16 +61,18 @@ Adding `refunded` to a response can break a client that only accepts three order
 **[Bundletrail](https://github.com/InsolenceDev/bundletrail) · Track JavaScript bundle size**<br>
 One static import shrank the build by 17 bytes but added 53,693 bytes of JavaScript to the initial load. [Follow the import trail](https://insolencedev.github.io/bundletrail/) or [reproduce the change with esbuild](https://github.com/InsolenceDev/bundletrail#reproduce-the-regression).
 
-Releases: [hookguard v0.1.0](https://github.com/InsolenceDev/hookguard/releases/tag/v0.1.0) · [envdrift v0.1.0](https://github.com/InsolenceDev/envdrift/releases/tag/v0.1.0) · [kinetic-hooks v1.0.0](https://github.com/InsolenceDev/kinetic-hooks/releases/tag/v1.0.0) · [gitpulse v1.0.0](https://github.com/InsolenceDev/gitpulse/releases/tag/v1.0.0) · [promptdiff v0.1.0](https://github.com/InsolenceDev/promptdiff/releases/tag/v0.1.0) · [mcprobe v1.0.0](https://github.com/InsolenceDev/mcprobe/releases/tag/v1.0.0) · [ctxpack v0.1.0](https://github.com/InsolenceDev/ctxpack/releases/tag/v0.1.0) · [Traceflame v0.1.0](https://github.com/InsolenceDev/traceflame/releases/tag/v0.1.0) · [Streamstub v1.0.0](https://github.com/InsolenceDev/streamstub/releases/tag/v1.0.0) · [Evaldelta v1.0.0](https://github.com/InsolenceDev/evaldelta/releases/tag/v1.0.0) · [Schemashift v1.0.0](https://github.com/InsolenceDev/schemashift/releases/tag/v1.0.0) · [Bundletrail v1.0.0](https://github.com/InsolenceDev/bundletrail/releases/tag/v1.0.0)
+Releases: [actshield v0.1.0](https://github.com/InsolenceDev/actshield/releases/tag/v0.1.0) · [miglock v0.1.0](https://github.com/InsolenceDev/miglock/releases/tag/v0.1.0) · [rulesmith v1.0.0](https://github.com/InsolenceDev/rulesmith/releases/tag/v1.0.0) · [binshield v0.1.0](https://github.com/InsolenceDev/binshield/releases/tag/v0.1.0) · [hookguard v0.1.0](https://github.com/InsolenceDev/hookguard/releases/tag/v0.1.0) · [envdrift v0.1.0](https://github.com/InsolenceDev/envdrift/releases/tag/v0.1.0) · [kinetic-hooks v1.0.0](https://github.com/InsolenceDev/kinetic-hooks/releases/tag/v1.0.0) · [gitpulse v1.0.0](https://github.com/InsolenceDev/gitpulse/releases/tag/v1.0.0) · [promptdiff v0.1.0](https://github.com/InsolenceDev/promptdiff/releases/tag/v0.1.0) · [mcprobe v1.0.0](https://github.com/InsolenceDev/mcprobe/releases/tag/v1.0.0) · [ctxpack v0.1.0](https://github.com/InsolenceDev/ctxpack/releases/tag/v0.1.0) · [Traceflame v0.1.0](https://github.com/InsolenceDev/traceflame/releases/tag/v0.1.0) · [Streamstub v1.0.0](https://github.com/InsolenceDev/streamstub/releases/tag/v1.0.0) · [Evaldelta v1.0.0](https://github.com/InsolenceDev/evaldelta/releases/tag/v1.0.0) · [Schemashift v1.0.0](https://github.com/InsolenceDev/schemashift/releases/tag/v1.0.0) · [Bundletrail v1.0.0](https://github.com/InsolenceDev/bundletrail/releases/tag/v1.0.0)
 
 <details>
-<summary><strong>477 tests in Node.js, TypeScript, Rust and Python and 28 Chrome CI suites passed</strong></summary>
+<summary><strong>541 tests in Node.js, TypeScript, Rust and Python and 29 Chrome CI suites passed</strong></summary>
 
-Each link opens a green GitHub Actions run. The number beside each app counts its automated unit/integration tests: Node.js unless the language is named. The second column gives one example check from each Chrome CI suite; `ctxpack`, `envdrift`, and `hookguard` are Rust-only CI suites without Chrome, so their examples come from their Cargo/policy tests.
+Each link opens a green GitHub Actions run. The number beside each app counts its automated unit/integration tests: Node.js unless the language is named. The second column gives one example check from each Chrome CI suite; `actshield`, `binshield`, `ctxpack`, `envdrift`, `hookguard`, and `miglock` are Rust-only CI suites without Chrome, so their examples come from their Cargo/CLI tests.
 
 | App (tests) | Example check |
 | --- | --- |
+| [actshield (19, Rust)](https://github.com/InsolenceDev/actshield/actions/runs/53231748076) | 12-rule workflow audit, safe auto-fix diff and self-dogfooding |
 | [Billfold (8)](https://github.com/InsolenceDev/billfold/actions/runs/52600524423) | Page breaks in PDF invoices |
+| [binshield (17, Rust)](https://github.com/InsolenceDev/binshield/actions/runs/53232111034) | PE/ELF/Mach-O/WASM hardening, entropy and release regression diff |
 | [Branchview (8)](https://github.com/InsolenceDev/branchview/actions/runs/52603894584) | Saving a single JSON value |
 | [Bundletrail (19)](https://github.com/InsolenceDev/bundletrail/actions/runs/52697576479) | Tracing a lazy import that became static |
 | [Byteplot (15)](https://github.com/InsolenceDev/byteplot/actions/runs/52640712760) | Reopening a report offline |
@@ -77,12 +91,14 @@ Each link opens a green GitHub Actions run. The number beside each app counts it
 | [kinetic-hooks (20, TypeScript)](https://github.com/InsolenceDev/kinetic-hooks/actions/runs/53223515382) | Interactive RK4 Motion Lab and axe-core checks |
 | [Leafbind (10)](https://github.com/InsolenceDev/leafbind/actions/runs/52640721776) | Text and page rotation in PDFs |
 | [mcprobe (16, TypeScript)](https://github.com/InsolenceDev/mcprobe/actions/runs/52863069058) | SARIF 2.1.0 export from the inspector |
+| [miglock (10, Rust)](https://github.com/InsolenceDev/miglock/actions/runs/53231785681) | Multi-dialect SQL lock detection and 3-phase zero-downtime rewrites |
 | [Pixelhaul (10)](https://github.com/InsolenceDev/pixelhaul/actions/runs/52640737942) | Alpha after resizing |
 | [Pressmark (12)](https://github.com/InsolenceDev/pressmark/actions/runs/52640690591) | Decoding 100 QR labels across ten sheets |
 | [promptdiff (22, Python)](https://github.com/InsolenceDev/promptdiff/actions/runs/53223619410) | Zero-CDN Prompt Diff Studio headless Chrome DOM check |
 | [Promptloom (7)](https://github.com/InsolenceDev/promptloom/actions/runs/52599335953) | File order in saved prompts |
 | [Queryquay (8)](https://github.com/InsolenceDev/queryquay/actions/runs/52602764521) | 64-bit IDs in CSV exports |
 | [Rowshift (21)](https://github.com/InsolenceDev/rowshift/actions/runs/52640706507) | Keeping the key when swapping files |
+| [rulesmith (18, TypeScript)](https://github.com/InsolenceDev/rulesmith/actions/runs/53231814413) | Cross-agent Sync Studio, Codex TOML translation and axe-core checks |
 | [Schemashift (38)](https://github.com/InsolenceDev/schemashift/actions/runs/52699511610) | Preserving 64-bit IDs in JSON reports |
 | [Spendline (9)](https://github.com/InsolenceDev/spendline/actions/runs/52599275431) | Saving a single month as CSV |
 | [Streamstub (22)](https://github.com/InsolenceDev/streamstub/actions/runs/52696072512) | Saving a retry fixture after HTTP 429 |
@@ -90,7 +106,7 @@ Each link opens a green GitHub Actions run. The number beside each app counts it
 | [Veilshot (10)](https://github.com/InsolenceDev/veilshot/actions/runs/52635298309) | Every pixel in a redacted PNG |
 | [Wavecut (18)](https://github.com/InsolenceDev/wavecut/actions/runs/52640722964) | Fades and gain across 48,000 samples |
 
-The [directory has its own test run](https://github.com/InsolenceDev/insolencedev.github.io/actions/runs/53225508831) with seven Node.js tests and Chrome checks for search, previews, offline packaging and accessibility across all 31 entries.
+The [directory has its own test run](https://github.com/InsolenceDev/insolencedev.github.io/actions/runs/53233237493) with seven Node.js tests and Chrome checks for search, previews, offline packaging and accessibility across all 35 entries.
 
 </details>
 
@@ -107,13 +123,13 @@ I adapted [Jam3’s WAV encoder](https://github.com/Experience-Monks/audiobuffer
 
 ## Languages in my projects
 
-- **Rust** · [hookguard evaluates parsed shell segments against built-in policy packs and allowlists](https://github.com/InsolenceDev/hookguard/blob/1d2ed3251ec4261679540da8c1ee0f2dc200b3bc/src/engine.rs#L30-L89) with per-rule microsecond tracing, while [ctxpack fits a token budget in two passes](https://github.com/InsolenceDev/ctxpack/blob/5d9d5a532c9574fe40e6ef80f55d41fb30fbcbbc/src/budget.rs#L235-L278), turning the lowest-priority files into skeletons before dropping files.
-- **TypeScript** · [kinetic-hooks integrates a substepped 4th-order Runge-Kutta spring oscillator](https://github.com/InsolenceDev/kinetic-hooks/blob/f139cea74052e6931950f6ea5cf99c00d36313ad/src/core/spring.ts#L129-L163) with adaptive stability substeps, while [mcprobe treats a narrowed enum as a breaking change](https://github.com/InsolenceDev/mcprobe/blob/fbbc1bed832731b3150b589e071fd7aa499b94b1/src/core/schema.ts#L101-L118) by normalizing JSON keys before comparing values.
+- **Rust** · [binshield parses PE32/PE32+ headers, mitigations and section flags](https://github.com/InsolenceDev/binshield/blob/7420363fbe7693f95f60e91f6257e8b890536b54/src/pe.rs#L36-L108) with zero external crates, [actshield builds AST-aware YAML auto-fix plans](https://github.com/InsolenceDev/actshield/blob/6af3be228036438cd1840788244649f2c867f75d/src/fix.rs#L56-L95), [hookguard evaluates parsed shell segments against built-in policy packs and allowlists](https://github.com/InsolenceDev/hookguard/blob/1d2ed3251ec4261679540da8c1ee0f2dc200b3bc/src/engine.rs#L30-L89), and [ctxpack fits a token budget in two passes](https://github.com/InsolenceDev/ctxpack/blob/5d9d5a532c9574fe40e6ef80f55d41fb30fbcbbc/src/budget.rs#L235-L278).
+- **TypeScript** · [rulesmith parses dotted and quoted TOML keys without dependencies](https://github.com/InsolenceDev/rulesmith/blob/ff539b99d3dc7d98bea85a92e14c67456838df33/src/parsers/toml.ts#L48-L107), [kinetic-hooks integrates a substepped 4th-order Runge-Kutta spring oscillator](https://github.com/InsolenceDev/kinetic-hooks/blob/f139cea74052e6931950f6ea5cf99c00d36313ad/src/core/spring.ts#L129-L163), and [mcprobe treats a narrowed enum as a breaking change](https://github.com/InsolenceDev/mcprobe/blob/fbbc1bed832731b3150b589e071fd7aa499b94b1/src/core/schema.ts#L101-L118).
 - **Python** · [promptdiff computes exact prompt-cache prefix divergence and preserved-token invariants](https://github.com/InsolenceDev/promptdiff/blob/9e612ee8411759d099562d8d59e03e0f30898224/src/promptdiff/diff.py#L46-L106), while [Traceflame flags a prompt cache bust](https://github.com/InsolenceDev/traceflame/blob/d6feb61d8393386394168df36cf21f4e4ec9091e/src/traceflame/analyze.py#L111-L133) when the hit rate drops at least 25 points below the previous warm turn.
 - **JavaScript** · [Keepone compares files byte by byte](https://github.com/InsolenceDev/keepone/blob/834fb6542264435e9eaa33acc92fb5482aa72a47/src/core.js#L30-L43) in a web worker.
 - **HTML** · [Veilshot’s labeled controls](https://github.com/InsolenceDev/veilshot/blob/764daee3e86db4f87f4f492641f9359a1af3543b/src/index.html#L96-L127) let you position redactions with a keyboard.
 - **CSS** · [Pressmark’s print styles](https://github.com/InsolenceDev/pressmark/blob/920029110ae7ee49b191202718b7889048d5d5b6/src/style.css#L239-L244) put each sheet of QR labels on a separate page.
-- **SQL** · [Queryquay’s SQLite queries](https://github.com/InsolenceDev/queryquay/blob/f336e19b76c7ee03d427962feea932ae955ad3b5/src/core.js#L9-L38) join shipments with ports and calculate cargo shares.
+- **SQL** · [miglock splits blocking DDL into Expand, Validate and Contract SQL phases](https://github.com/InsolenceDev/miglock/blob/a027f091231abc507ff34823e894a7c9477ba085/src/rewrite.rs#L94-L120), while [Queryquay’s SQLite queries](https://github.com/InsolenceDev/queryquay/blob/f336e19b76c7ee03d427962feea932ae955ad3b5/src/core.js#L9-L38) join shipments with ports and calculate cargo shares.
 - **Python for testing** · [Rowshift’s comparison script](https://github.com/InsolenceDev/rowshift/blob/d8b93ed259e1a12138fcc077a8ff38c72850d7b4/scripts/parity.py#L26-L53) checks my JavaScript port against [csv-diff](https://github.com/simonw/csv-diff) on 500 generated cases.
 
 <details>
