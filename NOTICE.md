@@ -1,6 +1,6 @@
 # Artwork credits
 
-The animated profile hero ([hero.svg](hero.svg)) is original vector artwork created for this profile.
+The animated profile graphics ([hero.svg](hero.svg), [stats-bento.svg](stats-bento.svg), [ecosystem.svg](ecosystem.svg), and [footer.svg](footer.svg)) are original vector artwork created for this profile.
 
 The QR code in [the legacy banner](banner.svg) comes from [Pressmark](https://github.com/InsolenceDev/pressmark), which uses [Project Nayuki’s QR Code generator](https://github.com/nayuki/QR-Code-generator). The wordmark uses [Archivo](https://github.com/Omnibus-Type/Archivo).
 
@@ -44,6 +44,5 @@ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
 FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
 AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ```

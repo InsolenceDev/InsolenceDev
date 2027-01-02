@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 248" width="1200" height="248" role="img" aria-labelledby="eco-title eco-desc">
+  <title id="eco-title">Insolence Engineering Pillars Architecture</title>
+  <desc id="eco-desc">Animated architecture map showing four open-source engineering pillars connected to a shared zero-telemetry core: AI Agent Guardrails, Security and Binary Analysis, Git and SQL CI Hooks, and Motion and Local Studios.</desc>
+  <defs>
+    <linearGradient id="ecoBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070c18"/>
+      <stop offset="100%" stop-color="#0d1527"/>
+    </linearGradient>
+    <linearGradient id="hubRing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .flow-l { stroke-dasharray: 8 7; animation: fLeft 2.4s linear infinite; }
+    .flow-r { stroke-dasharray: 8 7; animation: fRight 2.4s linear infinite; }
+    .hub-spin { transform-origin: 600px 124px; animation: hSpin 24s linear infinite; }
+    @keyframes fLeft { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -30; } }
+    @keyframes fRight { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 30; } }
+    @keyframes hSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) {
+      .flow-l, .flow-r, .hub-spin { animation: none; }
+    }
+  </style>
+
+  <rect width="1200" height="248" rx="18" fill="url(#ecoBg)" stroke="#1e293b" stroke-width="1.4"/>
+
+  <!-- Animated connector lines to center hub -->
+  <path class="flow-l" d="M 412 66 C 470 66, 482 110, 522 114" fill="none" stroke="#34d399" stroke-width="2" stroke-opacity="0.8"/>
+  <path class="flow-l" d="M 412 182 C 470 182, 482 138, 522 134" fill="none" stroke="#38bdf8" stroke-width="2" stroke-opacity="0.8"/>
+  <path class="flow-r" d="M 788 66 C 730 66, 718 110, 678 114" fill="none" stroke="#fb923c" stroke-width="2" stroke-opacity="0.8"/>
+  <path class="flow-r" d="M 788 182 C 730 182, 718 138, 678 134" fill="none" stroke="#a78bfa" stroke-width="2" stroke-opacity="0.8"/>
+
+  <!-- Left Top: AI Agents & Prompts -->
+  <g transform="translate(26, 22)">
+    <rect width="386" height="90" rx="14" fill="#091423" stroke="#34d399" stroke-opacity="0.42" stroke-width="1.2"/>
+    <text x="18" y="28" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6">01 · AI AGENT GUARDRAILS &amp; PROMPTS</text>
+    <text x="18" y="54" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">hookguard · rulesmith · promptdiff</text>
+    <text x="18" y="75" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">mcprobe · ctxpack · traceflame · evaldelta</text>
+  </g>
+
+  <!-- Left Bottom: Security & Binary Analysis -->
+  <g transform="translate(26, 136)">
+    <rect width="386" height="90" rx="14" fill="#091423" stroke="#38bdf8" stroke-opacity="0.42" stroke-width="1.2"/>
+    <text x="18" y="28" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6">02 · SECURITY &amp; BINARY ANALYSIS</text>
+    <text x="18" y="54" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">actshield · binshield · envdrift</text>
+    <text x="18" y="75" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Actions SAST · PE/ELF/Mach-O/WASM · .env</text>
+  </g>
+
+  <!-- Center Hub -->
+  <g>
+    <circle class="hub-spin" cx="600" cy="124" r="78" fill="none" stroke="url(#hubRing)" stroke-width="1.8" stroke-dasharray="10 8" stroke-opacity="0.7"/>
+    <circle cx="600" cy="124" r="66" fill="#060c1a" stroke="#334155" stroke-width="1.4"/>
+    <text x="600" y="108" text-anchor="middle" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="800">INSOLENCE</text>
+    <text x="600" y="128" text-anchor="middle" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">100% LOCAL</text>
+    <text x="600" y="146" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">SARIF · CI · MIT</text>
+  </g>
+
+  <!-- Right Top: Git, SQL & API CI Gates -->
+  <g transform="translate(788, 22)">
+    <rect width="386" height="90" rx="14" fill="#091423" stroke="#fb923c" stroke-opacity="0.42" stroke-width="1.2"/>
+    <text x="18" y="28" fill="#fdba74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6">03 · GIT, SQL &amp; RELEASE CI HOOKS</text>
+    <text x="18" y="54" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">miglock · gitpulse · schemashift</text>
+    <text x="18" y="75" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">bundletrail · streamstub · pre-commit</text>
+  </g>
+
+  <!-- Right Bottom: Motion & Offline Studios -->
+  <g transform="translate(788, 136)">
+    <rect width="386" height="90" rx="14" fill="#091423" stroke="#a78bfa" stroke-opacity="0.42" stroke-width="1.2"/>
+    <text x="18" y="28" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6">04 · MOTION &amp; OFFLINE WEB STUDIOS</text>
+    <text x="18" y="54" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">kinetic-hooks · 35 Browser Apps</text>
+    <text x="18" y="75" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">RK4 springs · 0 CDN · insolencedev.github.io</text>
+  </g>
+</svg>

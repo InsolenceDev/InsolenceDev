@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 132" width="1200" height="132" role="img" aria-labelledby="bento-title bento-desc">
+  <title id="bento-title">Insolence Portfolio Metrics</title>
+  <desc id="bento-desc">Four verified portfolio metrics: 35 open-source tools, 541 automated CI tests, 16 tagged releases, and zero telemetry.</desc>
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1527"/>
+      <stop offset="100%" stop-color="#070c18"/>
+    </linearGradient>
+    <linearGradient id="bar1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="bar2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="bar3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="bar4" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .dot-a { animation: p 2.6s ease-in-out infinite 0s; }
+    .dot-b { animation: p 2.6s ease-in-out infinite 0.65s; }
+    .dot-c { animation: p 2.6s ease-in-out infinite 1.3s; }
+    .dot-d { animation: p 2.6s ease-in-out infinite 1.95s; }
+    @keyframes p {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .dot-a, .dot-b, .dot-c, .dot-d { animation: none; }
+    }
+  </style>
+
+  <!-- Card 1: 35 Tools -->
+  <g transform="translate(0, 4)">
+    <rect width="288" height="124" rx="16" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.4"/>
+    <rect x="20" y="0" width="96" height="3" rx="1.5" fill="url(#bar1)"/>
+    <circle class="dot-a" cx="264" cy="24" r="4" fill="#34d399"/>
+    <text x="22" y="30" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">PUBLIC TOOLS</text>
+    <text x="22" y="78" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="40" font-weight="800" letter-spacing="-1">35</text>
+    <text x="82" y="75" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600">live on Pages</text>
+    <text x="22" y="106" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">16 Dev/Sec/AI · 19 Utilities</text>
+  </g>
+
+  <!-- Card 2: 541 Tests -->
+  <g transform="translate(304, 4)">
+    <rect width="288" height="124" rx="16" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.4"/>
+    <rect x="20" y="0" width="96" height="3" rx="1.5" fill="url(#bar2)"/>
+    <circle class="dot-b" cx="264" cy="24" r="4" fill="#38bdf8"/>
+    <text x="22" y="30" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">VERIFIED TESTS</text>
+    <text x="22" y="78" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="40" font-weight="800" letter-spacing="-1">541</text>
+    <text x="104" y="75" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600">passing in CI</text>
+    <text x="22" y="106" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">35 green runs · 29 Chrome axe</text>
+  </g>
+
+  <!-- Card 3: 16 Releases -->
+  <g transform="translate(608, 4)">
+    <rect width="288" height="124" rx="16" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.4"/>
+    <rect x="20" y="0" width="96" height="3" rx="1.5" fill="url(#bar3)"/>
+    <circle class="dot-c" cx="264" cy="24" r="4" fill="#a78bfa"/>
+    <text x="22" y="30" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">TAGGED RELEASES</text>
+    <text x="22" y="78" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="40" font-weight="800" letter-spacing="-1">16</text>
+    <text x="78" y="75" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600">ready to install</text>
+    <text x="22" y="106" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">6 Rust OS binaries · 6 Actions</text>
+  </g>
+
+  <!-- Card 4: Zero Telemetry -->
+  <g transform="translate(912, 4)">
+    <rect width="288" height="124" rx="16" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.4"/>
+    <rect x="20" y="0" width="96" height="3" rx="1.5" fill="url(#bar4)"/>
+    <circle class="dot-d" cx="264" cy="24" r="4" fill="#fbbf24"/>
+    <text x="22" y="30" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">PRIVACY &amp; BLOAT</text>
+    <text x="22" y="78" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="40" font-weight="800" letter-spacing="-1">0 B</text>
+    <text x="98" y="75" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600">outbound tracking</text>
+    <text x="22" y="106" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">0 runtime crates · 100% local</text>
+  </g>
+</svg>
