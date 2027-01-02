@@ -37,16 +37,16 @@
   <g transform="translate(26, 22)">
     <rect width="386" height="90" rx="14" fill="#091423" stroke="#34d399" stroke-opacity="0.42" stroke-width="1.2"/>
     <text x="18" y="28" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6">01 · AI AGENT GUARDRAILS &amp; PROMPTS</text>
-    <text x="18" y="54" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">hookguard · rulesmith · promptdiff</text>
-    <text x="18" y="75" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">mcprobe · ctxpack · traceflame · evaldelta</text>
+    <text x="18" y="54" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">skillvet · hookguard · rulesmith</text>
+    <text x="18" y="75" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">promptdiff · mcprobe · ctxpack · traceflame</text>
   </g>
 
-  <!-- Left Bottom: Security & Binary Analysis -->
+  <!-- Left Bottom: Security & Supply-Chain Analysis -->
   <g transform="translate(26, 136)">
     <rect width="386" height="90" rx="14" fill="#091423" stroke="#38bdf8" stroke-opacity="0.42" stroke-width="1.2"/>
-    <text x="18" y="28" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6">02 · SECURITY &amp; BINARY ANALYSIS</text>
-    <text x="18" y="54" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">actshield · binshield · envdrift</text>
-    <text x="18" y="75" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Actions SAST · PE/ELF/Mach-O/WASM · .env</text>
+    <text x="18" y="28" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6">02 · SECURITY &amp; SUPPLY-CHAIN ANALYSIS</text>
+    <text x="18" y="54" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">dockguard · lockdiff · actshield</text>
+    <text x="18" y="75" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">binshield · envdrift · Docker · SARIF 2.1.0</text>
   </g>
 
   <!-- Center Hub -->
@@ -63,14 +63,14 @@
     <rect width="386" height="90" rx="14" fill="#091423" stroke="#fb923c" stroke-opacity="0.42" stroke-width="1.2"/>
     <text x="18" y="28" fill="#fdba74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6">03 · GIT, SQL &amp; RELEASE CI HOOKS</text>
     <text x="18" y="54" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">miglock · gitpulse · schemashift</text>
-    <text x="18" y="75" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">bundletrail · streamstub · pre-commit</text>
+    <text x="18" y="75" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">bundletrail · streamstub · evaldelta</text>
   </g>
 
-  <!-- Right Bottom: Motion & Offline Studios -->
+  <!-- Right Bottom: Hooks, Motion & Offline Studios -->
   <g transform="translate(788, 136)">
     <rect width="386" height="90" rx="14" fill="#091423" stroke="#a78bfa" stroke-opacity="0.42" stroke-width="1.2"/>
-    <text x="18" y="28" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6">04 · MOTION &amp; OFFLINE WEB STUDIOS</text>
-    <text x="18" y="54" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">kinetic-hooks · 35 Browser Apps</text>
-    <text x="18" y="75" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">RK4 springs · 0 CDN · insolencedev.github.io</text>
+    <text x="18" y="28" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6">04 · HOOKS, MOTION &amp; WEB STUDIOS</text>
+    <text x="18" y="54" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">statehooks · kinetic-hooks</text>
+    <text x="18" y="75" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">39 Browser Apps · 0 CDN · 100% Local</text>
   </g>
 </svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 132" width="1200" height="132" role="img" aria-labelledby="bento-title bento-desc">
   <title id="bento-title">Insolence Portfolio Metrics</title>
-  <desc id="bento-desc">Four verified portfolio metrics: 35 open-source tools, 541 automated CI tests, 16 tagged releases, and zero telemetry.</desc>
+  <desc id="bento-desc">Four verified portfolio metrics: 39 open-source tools, 632 automated CI tests, 20 tagged releases, and zero telemetry.</desc>
   <defs>
     <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#0d1527"/>
@@ -38,37 +38,37 @@
     }
   </style>
 
-  <!-- Card 1: 35 Tools -->
+  <!-- Card 1: 39 Tools -->
   <g transform="translate(0, 4)">
     <rect width="288" height="124" rx="16" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.4"/>
     <rect x="20" y="0" width="96" height="3" rx="1.5" fill="url(#bar1)"/>
     <circle class="dot-a" cx="264" cy="24" r="4" fill="#34d399"/>
     <text x="22" y="30" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">PUBLIC TOOLS</text>
-    <text x="22" y="78" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="40" font-weight="800" letter-spacing="-1">35</text>
+    <text x="22" y="78" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="40" font-weight="800" letter-spacing="-1">39</text>
     <text x="82" y="75" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600">live on Pages</text>
-    <text x="22" y="106" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">16 Dev/Sec/AI · 19 Utilities</text>
+    <text x="22" y="106" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">20 Dev/Sec/AI · 19 Utilities</text>
   </g>
 
-  <!-- Card 2: 541 Tests -->
+  <!-- Card 2: 632 Tests -->
   <g transform="translate(304, 4)">
     <rect width="288" height="124" rx="16" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.4"/>
     <rect x="20" y="0" width="96" height="3" rx="1.5" fill="url(#bar2)"/>
     <circle class="dot-b" cx="264" cy="24" r="4" fill="#38bdf8"/>
     <text x="22" y="30" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">VERIFIED TESTS</text>
-    <text x="22" y="78" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="40" font-weight="800" letter-spacing="-1">541</text>
+    <text x="22" y="78" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="40" font-weight="800" letter-spacing="-1">632</text>
     <text x="104" y="75" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600">passing in CI</text>
-    <text x="22" y="106" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">35 green runs · 29 Chrome axe</text>
+    <text x="22" y="106" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">39 green runs · 31 Chrome CI</text>
   </g>
 
-  <!-- Card 3: 16 Releases -->
+  <!-- Card 3: 20 Releases -->
   <g transform="translate(608, 4)">
     <rect width="288" height="124" rx="16" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.4"/>
     <rect x="20" y="0" width="96" height="3" rx="1.5" fill="url(#bar3)"/>
     <circle class="dot-c" cx="264" cy="24" r="4" fill="#a78bfa"/>
     <text x="22" y="30" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">TAGGED RELEASES</text>
-    <text x="22" y="78" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="40" font-weight="800" letter-spacing="-1">16</text>
-    <text x="78" y="75" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600">ready to install</text>
-    <text x="22" y="106" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">6 Rust OS binaries · 6 Actions</text>
+    <text x="22" y="78" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="40" font-weight="800" letter-spacing="-1">20</text>
+    <text x="82" y="75" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600">ready to install</text>
+    <text x="22" y="106" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">8 Rust OS binaries · 11 Actions</text>
   </g>
 
   <!-- Card 4: Zero Telemetry -->

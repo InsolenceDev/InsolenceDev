@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="hero-title hero-desc">
   <title id="hero-title">Insolence — Zero-dependency systems, security &amp; AI developer tooling</title>
-  <desc id="hero-desc">Animated flagship header for InsolenceDev showcasing 35 verified open-source tools across Rust, TypeScript, Python, and JavaScript with a live terminal telemetry preview.</desc>
+  <desc id="hero-desc">Animated flagship header for InsolenceDev showcasing 39 verified open-source tools across Rust, TypeScript, Python, and JavaScript with a live terminal telemetry preview.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#060a14"/>
@@ -126,7 +126,7 @@
     <g transform="translate(364, 57)">
       <rect x="0" y="0" width="212" height="28" rx="14" fill="#062822" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.2"/>
       <circle class="live-dot" cx="15" cy="14" r="4" fill="#34d399"/>
-      <text x="27" y="18.5" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.4">35 VERIFIED TOOLS · CI OK</text>
+      <text x="27" y="18.5" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.4">39 VERIFIED TOOLS · CI OK</text>
     </g>
 
     <!-- Main headline & subtitle -->
@@ -136,24 +136,24 @@
 
     <!-- Language & proof pills -->
     <g transform="translate(44, 248)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">
-      <rect x="0" y="0" width="114" height="32" rx="9" fill="#171014" stroke="#fb923c" stroke-opacity="0.48" stroke-width="1.1"/>
+      <rect x="0" y="0" width="106" height="32" rx="9" fill="#171014" stroke="#fb923c" stroke-opacity="0.48" stroke-width="1.1"/>
       <circle cx="15" cy="16" r="4" fill="#fb923c"/>
-      <text x="26" y="20.5" fill="#fed7aa">Rust · 6</text>
+      <text x="26" y="20.5" fill="#fed7aa">Rust · 8</text>
 
-      <rect x="124" y="0" width="150" height="32" rx="9" fill="#0c172b" stroke="#38bdf8" stroke-opacity="0.48" stroke-width="1.1"/>
-      <circle cx="139" cy="16" r="4" fill="#38bdf8"/>
-      <text x="150" y="20.5" fill="#bae6fd">TypeScript · 4</text>
+      <rect x="115" y="0" width="144" height="32" rx="9" fill="#0c172b" stroke="#38bdf8" stroke-opacity="0.48" stroke-width="1.1"/>
+      <circle cx="130" cy="16" r="4" fill="#38bdf8"/>
+      <text x="141" y="20.5" fill="#bae6fd">TypeScript · 5</text>
 
-      <rect x="284" y="0" width="124" height="32" rx="9" fill="#0c1f1c" stroke="#34d399" stroke-opacity="0.48" stroke-width="1.1"/>
-      <circle cx="299" cy="16" r="4" fill="#34d399"/>
-      <text x="310" y="20.5" fill="#a7f3d0">Python · 2</text>
+      <rect x="268" y="0" width="118" height="32" rx="9" fill="#0c1f1c" stroke="#34d399" stroke-opacity="0.48" stroke-width="1.1"/>
+      <circle cx="283" cy="16" r="4" fill="#34d399"/>
+      <text x="294" y="20.5" fill="#a7f3d0">Python · 3</text>
 
-      <rect x="418" y="0" width="118" height="32" rx="9" fill="#18122b" stroke="#a78bfa" stroke-opacity="0.48" stroke-width="1.1"/>
-      <circle cx="433" cy="16" r="4" fill="#a78bfa"/>
-      <text x="444" y="20.5" fill="#ddd6fe">JS · 23</text>
+      <rect x="395" y="0" width="104" height="32" rx="9" fill="#18122b" stroke="#a78bfa" stroke-opacity="0.48" stroke-width="1.1"/>
+      <circle cx="410" cy="16" r="4" fill="#a78bfa"/>
+      <text x="421" y="20.5" fill="#ddd6fe">JS · 23</text>
 
-      <rect x="546" y="0" width="122" height="32" rx="9" fill="#0d1526" stroke="#475569" stroke-opacity="0.7" stroke-width="1.1"/>
-      <text x="562" y="20.5" fill="#cbd5e1">MIT · 0 Track</text>
+      <rect x="508" y="0" width="132" height="32" rx="9" fill="#0d1526" stroke="#475569" stroke-opacity="0.7" stroke-width="1.1"/>
+      <text x="574" y="20.5" text-anchor="middle" fill="#cbd5e1">MIT · 0 Track</text>
     </g>
 
     <!-- Right-side Animated Live Telemetry Terminal Card -->
@@ -167,7 +167,7 @@
         <circle cx="743" cy="52" r="5" fill="#fbbf24" fill-opacity="0.85"/>
         <circle cx="760" cy="52" r="5" fill="#34d399" fill-opacity="0.85"/>
         <text x="780" y="56" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">insolence-cli — live local suite</text>
-        <text x="1088" y="56" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">541 PASS</text>
+        <text x="1088" y="56" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">632 PASS</text>
 
         <!-- Animated light scanline across terminal top edge -->
         <rect class="scan-bar" x="706" y="69" width="140" height="2" fill="url(#scanGrad)"/>
