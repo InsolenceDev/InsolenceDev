@@ -1,26 +1,41 @@
-[![Insolence — a pair of arrows, overlapping color swatches, and a QR code that opens Pressmark](banner.svg)](https://insolencedev.github.io/pressmark/)
+[![Insolence — Open-source dev & AI tooling · 31 verified tools in Rust, TypeScript, Python and JavaScript](hero.svg)](https://insolencedev.github.io/)
 
-I build open-source tools for testing AI clients and MCP servers, packing code into LLM context, profiling coding-agent sessions and catching API and bundle regressions. Each of the seven tools below has a browser demo and a command-line guide.
+I build open-source tools for guarding AI coding-agent hooks, keeping `.env` and system prompts in sync, animating interfaces with RK4 spring physics, running parallel Git hooks, testing MCP servers and AI clients, packing code into LLM context, profiling agent sessions, and catching API and bundle regressions. Every flagship below ships a zero-telemetry interactive browser studio alongside a local CLI or library guide.
 
-**[Explore all 26 tools](https://insolencedev.github.io/)** · [Directory source](https://github.com/InsolenceDev/insolencedev.github.io)
+**[Explore all 31 tools](https://insolencedev.github.io/)** · [Directory source](https://github.com/InsolenceDev/insolencedev.github.io)
 
 <a href="https://insolencedev.github.io/">
   <picture>
     <source media="(max-width: 960px)" srcset="tools-mobile.svg">
-    <img alt="26 tools by category. Developer tools 7, Work 8, Data and AI 5, Media 3, Design 3. Each icon represents one app." src="tools.svg" width="100%">
+    <img alt="31 tools by category. Developer tools 12, Work 8, Data and AI 5, Media 3, Design 3. Each icon represents one app." src="tools.svg" width="100%">
   </picture>
 </a>
 
-## Developer and AI tools
+## Featured hooks, animations & AI tools
 
-**[mcprobe](https://github.com/InsolenceDev/mcprobe) · Test MCP servers in CI**<br>
-The sample release candidate removes a tool, makes `approval_ticket` required and narrows an enum: eight breaking changes in all. It also leaks three log lines onto stdout and adds 1,934 prompt tokens to every model turn. [Inspect the diff](https://insolencedev.github.io/mcprobe/), [run the failing check](https://github.com/InsolenceDev/mcprobe#try-a-live-failing-check-in-1-command) or [gate pull requests with `InsolenceDev/mcprobe@v1`](https://github.com/InsolenceDev/mcprobe#github-action-insolencedevmcprobev1).
+**[hookguard](https://github.com/InsolenceDev/hookguard) · Sub-millisecond safety hook engine for AI coding agents (Rust)**<br>
+Zero-external-crate Rust firewall (`554 KiB` stripped binary) for **Claude Code**, **Codex CLI**, and **Cursor** `PreToolUse` / `PostToolUse` / `Stop` hooks. A token-aware shell and path parser evaluates 24 built-in rules across four security packs (`destructive-shell`, `secret-files`, `exfiltration`, `git-safety`), running the 22-case policy suite in ~2.5 ms (~112 us mean per event) with SARIF 2.1.0 CI output. [Open the Hook Policy Playground](https://insolencedev.github.io/hookguard/) · [Animated demo](https://github.com/InsolenceDev/hookguard/blob/main/docs/demo.gif) · [CLI quick start](https://github.com/InsolenceDev/hookguard#quick-start) · [v0.1.0 binaries](https://github.com/InsolenceDev/hookguard/releases/tag/v0.1.0)
 
-**[ctxpack](https://github.com/InsolenceDev/ctxpack) · Pack a codebase for an LLM**<br>
-Skeleton mode keeps imports, types, signatures and doc comments, cutting a sample payments repository from 6,009 to 2,512 tokens. Five secrets and two local paths are redacted before anything is printed. [Try the token budget](https://insolencedev.github.io/ctxpack/) or [download the zero-dependency binary](https://github.com/InsolenceDev/ctxpack/releases/tag/v0.1.0) for Linux, macOS or Windows.
+**[envdrift](https://github.com/InsolenceDev/envdrift) · Static `.env`, Docker Compose & CI variable drift guard (Rust)**<br>
+Zero-external-crate Rust guard (`540 KiB` binary) that scans TypeScript/JS, Python, Rust, Go, Docker Compose, and GitHub Actions against `.env.example` and `@type(...)` schemas. On `acme-stack`, it catches five undocumented variables, three schema errors, two dead keys, and a redacted secret leak in one pass, with a portable Git pre-commit hook and SARIF 2.1.0 GitHub Action. [Open the Drift Matrix](https://insolencedev.github.io/envdrift/) · [Animated demo](https://github.com/InsolenceDev/envdrift/blob/main/docs/demo.gif) · [CLI quick start](https://github.com/InsolenceDev/envdrift#quick-start) · [v0.1.0 binaries](https://github.com/InsolenceDev/envdrift/releases/tag/v0.1.0)
 
-**[Traceflame](https://github.com/InsolenceDev/traceflame) · Profile AI coding-agent sessions**<br>
-In an 18-turn Codex session, the prompt cache hit rate falls from 91.2% to 8.4% at turn 10, then the same pytest command fails three times in a row. The cleaner rerun costs 63% less. [Open the flamegraph](https://insolencedev.github.io/traceflame/) or [install the wheel](https://github.com/InsolenceDev/traceflame/releases/tag/v0.1.0) and point it at your own Codex or Claude Code logs.
+**[kinetic-hooks](https://github.com/InsolenceDev/kinetic-hooks) · RK4 spring physics & motion hooks library (TypeScript)**<br>
+Zero-runtime-dependency library with 10 dual-API motion primitives — framework-agnostic DOM controllers (`kinetic-hooks/dom`, `7.89 KiB` gz) and React 18+ hooks (`kinetic-hooks/react`, `8.55 KiB` gz) backed by a pure substepped 4th-order Runge-Kutta core (`kinetic-hooks/core`, `3.45 KiB` gz): `useSpring`, `useMagnetic`, `useTilt3D`, `useSpotlight`, `useScrollProgress`, `useScrambleText`, `useStagger`, `useParallax`, `useInertiaDrag`, and `useReducedMotion`. [Open the Motion Lab](https://insolencedev.github.io/kinetic-hooks/) · [Animated demo](https://github.com/InsolenceDev/kinetic-hooks/blob/main/docs/demo.gif) · [React & Vanilla TS quick start](https://github.com/InsolenceDev/kinetic-hooks#quick-start) · [v1.0.0 release](https://github.com/InsolenceDev/kinetic-hooks/releases/tag/v1.0.0)
+
+**[gitpulse](https://github.com/InsolenceDev/gitpulse) · Parallel staged-file Git hooks runner & CI gate (TypeScript)**<br>
+Zero-runtime-dependency `pre-commit`, `commit-msg`, and `pre-push` orchestrator with backup-safe hook installation and built-in `GP001`–`GP006` guards for secret leaks, merge-conflict markers, oversized blobs, debug tokens, Conventional Commits, and glob-filtered tasks — shared identically between laptop hooks and [`InsolenceDev/gitpulse@v1`](https://github.com/InsolenceDev/gitpulse#github-action-insolencedevgitpulsev1) with SARIF 2.1.0 output. [Open the Pipeline Studio](https://insolencedev.github.io/gitpulse/) · [Animated demo](https://github.com/InsolenceDev/gitpulse/blob/main/docs/demo.gif) · [CLI quick start](https://github.com/InsolenceDev/gitpulse#quick-start) · [v1.0.0 release](https://github.com/InsolenceDev/gitpulse/releases/tag/v1.0.0)
+
+**[promptdiff](https://github.com/InsolenceDev/promptdiff) · Semantic system-prompt diff & cache-prefix break analyzer (Python)**<br>
+Zero-dependency Python 3.10+ analyzer for `AGENTS.md`, `CLAUDE.md`, `.cursorrules`, `SKILL.md`, and LLM system prompts. On the bundled PR fixture, a volatile sprint block at line 20 drops cache prefix retention to 23.4% (+$29.05/mo), introduces two contradictory directives, and renames `{{repo_root}}` — toggling bottom-reorder recovery lifts retention to 79.8%. Ships a pre-commit hook and `InsolenceDev/promptdiff@v0.1.0` Action. [Open the Prompt Diff Studio](https://insolencedev.github.io/promptdiff/) · [Animated demo](https://github.com/InsolenceDev/promptdiff/blob/main/docs/demo.gif) · [CLI reference](https://github.com/InsolenceDev/promptdiff#promptdiff-compare) · [v0.1.0 wheel](https://github.com/InsolenceDev/promptdiff/releases/tag/v0.1.0)
+
+**[mcprobe](https://github.com/InsolenceDev/mcprobe) · Test MCP servers in CI (TypeScript)**<br>
+The sample release candidate removes a tool, makes `approval_ticket` required, and narrows an enum: eight breaking changes in all. It also leaks three log lines onto stdout and adds 1,934 prompt tokens to every model turn. [Inspect the diff](https://insolencedev.github.io/mcprobe/) · [Run the failing check](https://github.com/InsolenceDev/mcprobe#try-a-live-failing-check-in-1-command) · [Gate PRs with `InsolenceDev/mcprobe@v1`](https://github.com/InsolenceDev/mcprobe#github-action-insolencedevmcprobev1)
+
+**[ctxpack](https://github.com/InsolenceDev/ctxpack) · Pack a codebase for an LLM (Rust)**<br>
+Skeleton mode keeps imports, types, signatures, and doc comments, cutting a sample payments repository from 6,009 to 2,512 tokens. Five secrets and two local paths are redacted before anything is printed. [Try the token budget](https://insolencedev.github.io/ctxpack/) · [Quick start](https://github.com/InsolenceDev/ctxpack#quick-start) · [v0.1.0 binaries](https://github.com/InsolenceDev/ctxpack/releases/tag/v0.1.0)
+
+**[Traceflame](https://github.com/InsolenceDev/traceflame) · Profile AI coding-agent sessions (Python)**<br>
+In an 18-turn Codex session, the prompt cache hit rate falls from 91.2% to 8.4% at turn 10, then the same pytest command fails three times in a row. The cleaner rerun costs 63% less. [Open the flamegraph](https://insolencedev.github.io/traceflame/) · [Quick start](https://github.com/InsolenceDev/traceflame#quick-start) · [v0.1.0 wheel](https://github.com/InsolenceDev/traceflame/releases/tag/v0.1.0)
 
 **[Streamstub](https://github.com/InsolenceDev/streamstub) · Test an AI client offline**<br>
 [Replay a rate limit](https://insolencedev.github.io/streamstub/) and step through the retry, chunk by chunk. Export the fixture and [run it against your client](https://github.com/InsolenceDev/streamstub#quick-start) on a local server.
@@ -34,12 +49,12 @@ Adding `refunded` to a response can break a client that only accepts three order
 **[Bundletrail](https://github.com/InsolenceDev/bundletrail) · Track JavaScript bundle size**<br>
 One static import shrank the build by 17 bytes but added 53,693 bytes of JavaScript to the initial load. [Follow the import trail](https://insolencedev.github.io/bundletrail/) or [reproduce the change with esbuild](https://github.com/InsolenceDev/bundletrail#reproduce-the-regression).
 
-Releases: [mcprobe v1.0.0](https://github.com/InsolenceDev/mcprobe/releases/tag/v1.0.0) · [ctxpack v0.1.0](https://github.com/InsolenceDev/ctxpack/releases/tag/v0.1.0) · [Traceflame v0.1.0](https://github.com/InsolenceDev/traceflame/releases/tag/v0.1.0) · [Streamstub v1.0.0](https://github.com/InsolenceDev/streamstub/releases/tag/v1.0.0) · [Evaldelta v1.0.0](https://github.com/InsolenceDev/evaldelta/releases/tag/v1.0.0) · [Schemashift v1.0.0](https://github.com/InsolenceDev/schemashift/releases/tag/v1.0.0) · [Bundletrail v1.0.0](https://github.com/InsolenceDev/bundletrail/releases/tag/v1.0.0)
+Releases: [hookguard v0.1.0](https://github.com/InsolenceDev/hookguard/releases/tag/v0.1.0) · [envdrift v0.1.0](https://github.com/InsolenceDev/envdrift/releases/tag/v0.1.0) · [kinetic-hooks v1.0.0](https://github.com/InsolenceDev/kinetic-hooks/releases/tag/v1.0.0) · [gitpulse v1.0.0](https://github.com/InsolenceDev/gitpulse/releases/tag/v1.0.0) · [promptdiff v0.1.0](https://github.com/InsolenceDev/promptdiff/releases/tag/v0.1.0) · [mcprobe v1.0.0](https://github.com/InsolenceDev/mcprobe/releases/tag/v1.0.0) · [ctxpack v0.1.0](https://github.com/InsolenceDev/ctxpack/releases/tag/v0.1.0) · [Traceflame v0.1.0](https://github.com/InsolenceDev/traceflame/releases/tag/v0.1.0) · [Streamstub v1.0.0](https://github.com/InsolenceDev/streamstub/releases/tag/v1.0.0) · [Evaldelta v1.0.0](https://github.com/InsolenceDev/evaldelta/releases/tag/v1.0.0) · [Schemashift v1.0.0](https://github.com/InsolenceDev/schemashift/releases/tag/v1.0.0) · [Bundletrail v1.0.0](https://github.com/InsolenceDev/bundletrail/releases/tag/v1.0.0)
 
 <details>
-<summary><strong>378 tests in Node.js, Rust and Python and 25 Chrome suites passed</strong></summary>
+<summary><strong>477 tests in Node.js, TypeScript, Rust and Python and 28 Chrome CI suites passed</strong></summary>
 
-Each link opens a GitHub Actions run. The number beside each app counts its tests: Node.js unless the language is named. The second column gives one example from each Chrome suite. ctxpack has no Chrome suite, so its example comes from the Rust tests.
+Each link opens a green GitHub Actions run. The number beside each app counts its automated unit/integration tests: Node.js unless the language is named. The second column gives one example check from each Chrome CI suite; `ctxpack`, `envdrift`, and `hookguard` are Rust-only CI suites without Chrome, so their examples come from their Cargo/policy tests.
 
 | App (tests) | Example check |
 | --- | --- |
@@ -52,14 +67,19 @@ Each link opens a GitHub Actions run. The number beside each app counts its test
 | [Cuecraft (10)](https://github.com/InsolenceDev/cuecraft/actions/runs/52603967791) | SRT and WebVTT downloads |
 | [Daybridge (11)](https://github.com/InsolenceDev/daybridge/actions/runs/52603928471) | Calendar times when clocks go back |
 | [Draftpick (9)](https://github.com/InsolenceDev/draftpick/actions/runs/52635212130) | Merged text in the saved file |
+| [envdrift (17, Rust)](https://github.com/InsolenceDev/envdrift/actions/runs/53224558692) | Polyglot `.env` drift, schema checks and secret redaction |
 | [Evaldelta (30)](https://github.com/InsolenceDev/evaldelta/actions/runs/52698841935) | Highlighting a change from 14 to 30 days |
 | [Folioshift (11)](https://github.com/InsolenceDev/folioshift/actions/runs/52636277638) | File contents after renaming |
+| [gitpulse (10, TypeScript)](https://github.com/InsolenceDev/gitpulse/actions/runs/53223543139) | Parallel hook pipeline studio and axe-core checks |
+| [hookguard (30, Rust)](https://github.com/InsolenceDev/hookguard/actions/runs/53223400993) | 22/22 `PreToolUse` policy regression suite and SARIF export |
 | [Inklift (5)](https://github.com/InsolenceDev/inklift/actions/runs/52636295936) | Reading text from a crop |
 | [Keepone (16)](https://github.com/InsolenceDev/keepone/actions/runs/52635268617) | Nested folders in the ZIP |
+| [kinetic-hooks (20, TypeScript)](https://github.com/InsolenceDev/kinetic-hooks/actions/runs/53223515382) | Interactive RK4 Motion Lab and axe-core checks |
 | [Leafbind (10)](https://github.com/InsolenceDev/leafbind/actions/runs/52640721776) | Text and page rotation in PDFs |
 | [mcprobe (16, TypeScript)](https://github.com/InsolenceDev/mcprobe/actions/runs/52863069058) | SARIF 2.1.0 export from the inspector |
 | [Pixelhaul (10)](https://github.com/InsolenceDev/pixelhaul/actions/runs/52640737942) | Alpha after resizing |
 | [Pressmark (12)](https://github.com/InsolenceDev/pressmark/actions/runs/52640690591) | Decoding 100 QR labels across ten sheets |
+| [promptdiff (22, Python)](https://github.com/InsolenceDev/promptdiff/actions/runs/53223619410) | Zero-CDN Prompt Diff Studio headless Chrome DOM check |
 | [Promptloom (7)](https://github.com/InsolenceDev/promptloom/actions/runs/52599335953) | File order in saved prompts |
 | [Queryquay (8)](https://github.com/InsolenceDev/queryquay/actions/runs/52602764521) | 64-bit IDs in CSV exports |
 | [Rowshift (21)](https://github.com/InsolenceDev/rowshift/actions/runs/52640706507) | Keeping the key when swapping files |
@@ -70,7 +90,7 @@ Each link opens a GitHub Actions run. The number beside each app counts its test
 | [Veilshot (10)](https://github.com/InsolenceDev/veilshot/actions/runs/52635298309) | Every pixel in a redacted PNG |
 | [Wavecut (18)](https://github.com/InsolenceDev/wavecut/actions/runs/52640722964) | Fades and gain across 48,000 samples |
 
-The [directory has its own test run](https://github.com/InsolenceDev/insolencedev.github.io/actions/runs/52866185575) with seven Node.js tests and Chrome checks for search, previews and accessibility.
+The [directory has its own test run](https://github.com/InsolenceDev/insolencedev.github.io/actions/runs/53225508831) with seven Node.js tests and Chrome checks for search, previews, offline packaging and accessibility across all 31 entries.
 
 </details>
 
@@ -87,9 +107,9 @@ I adapted [Jam3’s WAV encoder](https://github.com/Experience-Monks/audiobuffer
 
 ## Languages in my projects
 
-- **TypeScript** · [mcprobe treats a narrowed enum as a breaking change](https://github.com/InsolenceDev/mcprobe/blob/fbbc1bed832731b3150b589e071fd7aa499b94b1/src/core/schema.ts#L101-L118) and compares enum values as normalized JSON, so reordered object keys don’t count as a removal.
-- **Rust** · [ctxpack fits a token budget in two passes](https://github.com/InsolenceDev/ctxpack/blob/5d9d5a532c9574fe40e6ef80f55d41fb30fbcbbc/src/budget.rs#L235-L278). It turns the lowest-priority files into skeletons first and drops files only when that isn’t enough.
-- **Python** · [Traceflame flags a prompt cache bust](https://github.com/InsolenceDev/traceflame/blob/d6feb61d8393386394168df36cf21f4e4ec9091e/src/traceflame/analyze.py#L111-L133) when the hit rate drops at least 25 points below the previous warm turn, then prices the cached tokens that were lost.
+- **Rust** · [hookguard evaluates parsed shell segments against built-in policy packs and allowlists](https://github.com/InsolenceDev/hookguard/blob/1d2ed3251ec4261679540da8c1ee0f2dc200b3bc/src/engine.rs#L30-L89) with per-rule microsecond tracing, while [ctxpack fits a token budget in two passes](https://github.com/InsolenceDev/ctxpack/blob/5d9d5a532c9574fe40e6ef80f55d41fb30fbcbbc/src/budget.rs#L235-L278), turning the lowest-priority files into skeletons before dropping files.
+- **TypeScript** · [kinetic-hooks integrates a substepped 4th-order Runge-Kutta spring oscillator](https://github.com/InsolenceDev/kinetic-hooks/blob/f139cea74052e6931950f6ea5cf99c00d36313ad/src/core/spring.ts#L129-L163) with adaptive stability substeps, while [mcprobe treats a narrowed enum as a breaking change](https://github.com/InsolenceDev/mcprobe/blob/fbbc1bed832731b3150b589e071fd7aa499b94b1/src/core/schema.ts#L101-L118) by normalizing JSON keys before comparing values.
+- **Python** · [promptdiff computes exact prompt-cache prefix divergence and preserved-token invariants](https://github.com/InsolenceDev/promptdiff/blob/9e612ee8411759d099562d8d59e03e0f30898224/src/promptdiff/diff.py#L46-L106), while [Traceflame flags a prompt cache bust](https://github.com/InsolenceDev/traceflame/blob/d6feb61d8393386394168df36cf21f4e4ec9091e/src/traceflame/analyze.py#L111-L133) when the hit rate drops at least 25 points below the previous warm turn.
 - **JavaScript** · [Keepone compares files byte by byte](https://github.com/InsolenceDev/keepone/blob/834fb6542264435e9eaa33acc92fb5482aa72a47/src/core.js#L30-L43) in a web worker.
 - **HTML** · [Veilshot’s labeled controls](https://github.com/InsolenceDev/veilshot/blob/764daee3e86db4f87f4f492641f9359a1af3543b/src/index.html#L96-L127) let you position redactions with a keyboard.
 - **CSS** · [Pressmark’s print styles](https://github.com/InsolenceDev/pressmark/blob/920029110ae7ee49b191202718b7889048d5d5b6/src/style.css#L239-L244) put each sheet of QR labels on a separate page.
@@ -141,7 +161,7 @@ Each project name links to its code. The link beside it opens a working example.
 - **Inklift** uses [Tesseract.js](https://github.com/naptha/tesseract.js) to read printed English. I added keyboard and pointer controls for cropping. Inklift scans the full image when you open it. Choose **Read crop** to scan just the selected area again.
 - **Rowshift** runs my JavaScript port of Simon Willison’s [csv-diff](https://github.com/simonw/csv-diff) in a web worker. The worker sends results to the table 50 rows at a time.
 - **Chromatic Proof** builds on Lea Verou’s [Contrast Ratio](https://github.com/siege-media/contrast-ratio). I added a search for nearby passing shades so you can preview a fix before copying the CSS.
-- **Pressmark** uses [Project Nayuki’s QR encoder](https://github.com/nayuki/QR-Code-generator). I added batch printing on A4 and US Letter. The QR code in the banner opens the tool that made it.
+- **Pressmark** uses [Project Nayuki’s QR encoder](https://github.com/nayuki/QR-Code-generator). I added batch printing on A4 and US Letter. The QR code in [the legacy banner](banner.svg) opens the tool that made it.
 
 </details>
 

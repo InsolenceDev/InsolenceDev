@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Insolence — Open-source dev &amp; AI tooling</title>
+  <desc id="hero-desc">Insolence. Open-source dev and AI tooling, 31 verified tools built in Rust, TypeScript, Python, and JavaScript, featuring an animated orbital telemetry dial and live waveform.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d1a"/>
+      <stop offset="55%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#11192e"/>
+    </linearGradient>
+    <radialGradient id="glow-sky" cx="16%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-mint" cx="84%" cy="74%" r="48%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-violet" cx="62%" cy="15%" r="38%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="wave-stroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25"/>
+      <stop offset="35%" stop-color="#34d399" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#a78bfa" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="emblem-stroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.48"/>
+    </pattern>
+    <clipPath id="card-clip">
+      <rect x="0" y="0" width="1200" height="260" rx="22"/>
+    </clipPath>
+    <clipPath id="wave-clip">
+      <rect x="748" y="34" width="414" height="192" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .orbit-cw {
+      transform-origin: 955px 130px;
+      animation: spinCw 26s linear infinite;
+    }
+    .orbit-ccw {
+      transform-origin: 955px 130px;
+      animation: spinCcw 18s linear infinite;
+    }
+    .core-pulse {
+      transform-origin: 955px 130px;
+      animation: breathe 3.6s ease-in-out infinite;
+    }
+    .wave-a {
+      stroke-dasharray: 12 8;
+      animation: dashSlide 3.4s linear infinite;
+    }
+    .wave-b {
+      stroke-dasharray: 18 10;
+      animation: dashSlideRev 4.8s linear infinite;
+    }
+    .live-dot {
+      animation: dotPulse 2.2s ease-in-out infinite;
+    }
+    .glow-breath {
+      animation: glowFade 5.5s ease-in-out infinite;
+    }
+    @keyframes spinCw {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinCcw {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes breathe {
+      0%, 100% { transform: scale(1); opacity: 0.72; }
+      50% { transform: scale(1.09); opacity: 0.30; }
+    }
+    @keyframes dashSlide {
+      from { stroke-dashoffset: 40; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes dashSlideRev {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: 56; }
+    }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes glowFade {
+      0%, 100% { opacity: 0.9; }
+      50% { opacity: 0.55; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .orbit-cw, .orbit-ccw, .core-pulse, .wave-a, .wave-b, .live-dot, .glow-breath {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Background layers -->
+    <rect x="0" y="0" width="1200" height="260" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1200" height="260" fill="url(#dots)"/>
+    <rect class="glow-breath" x="0" y="0" width="1200" height="260" fill="url(#glow-sky)"/>
+    <rect class="glow-breath" x="0" y="0" width="1200" height="260" fill="url(#glow-mint)"/>
+    <rect x="0" y="0" width="1200" height="260" fill="url(#glow-violet)"/>
+    <rect x="0" y="0" width="1200" height="3" fill="url(#accent-line)"/>
+    <rect x="1" y="1" width="1198" height="258" rx="21" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+    <!-- Left identity & typography block (x=52..710) -->
+    <!-- Emblem mark -->
+    <rect x="52" y="42" width="54" height="54" rx="14" fill="#0f172a" stroke="url(#emblem-stroke)" stroke-width="2"/>
+    <path d="M68 58H90L68 80H90" fill="none" stroke="#f8fafc" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="90" cy="58" r="3" fill="#34d399"/>
+
+    <!-- Brand wordmark + live count pill -->
+    <text x="122" y="82" fill="#f8fafc" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="48" font-weight="800" letter-spacing="-1.4">Insolence</text>
+
+    <rect x="358" y="54" width="174" height="28" rx="14" fill="#07221d" stroke="#10b981" stroke-opacity="0.6" stroke-width="1"/>
+    <circle class="live-dot" cx="375" cy="68" r="4" fill="#34d399"/>
+    <text x="387" y="72" fill="#a7f3d0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">31 VERIFIED TOOLS</text>
+
+    <!-- Main subtitle -->
+    <text x="52" y="132" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="600">Open-source dev &amp; AI tooling</text>
+    <text x="52" y="160" fill="#94a3b8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15.5">Sub-millisecond hooks, offline studios, zero-dependency CLIs &amp; CI-verified libraries.</text>
+
+    <!-- Language & stack pills (x=52..690) -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">
+      <rect x="52" y="186" width="76" height="32" rx="9" fill="#0f172a" stroke="#fb923c" stroke-opacity="0.55"/>
+      <circle cx="68" cy="202" r="3.5" fill="#fb923c"/>
+      <text x="80" y="206" fill="#fed7aa">Rust</text>
+
+      <rect x="138" y="186" width="122" height="32" rx="9" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.55"/>
+      <circle cx="154" cy="202" r="3.5" fill="#38bdf8"/>
+      <text x="166" y="206" fill="#bae6fd">TypeScript</text>
+
+      <rect x="270" y="186" width="92" height="32" rx="9" fill="#0f172a" stroke="#34d399" stroke-opacity="0.55"/>
+      <circle cx="286" cy="202" r="3.5" fill="#34d399"/>
+      <text x="298" y="206" fill="#a7f3d0">Python</text>
+
+      <rect x="372" y="186" width="124" height="32" rx="9" fill="#0f172a" stroke="#fbbf24" stroke-opacity="0.55"/>
+      <circle cx="388" cy="202" r="3.5" fill="#fbbf24"/>
+      <text x="400" y="206" fill="#fde68a">JavaScript</text>
+
+      <rect x="506" y="186" width="194" height="32" rx="9" fill="#0f172a" stroke="#334155"/>
+      <text x="603" y="206" text-anchor="middle" fill="#cbd5e1">insolencedev.github.io</text>
+    </g>
+
+    <!-- Right animated orbital & waveform telemetry card (x=748..1162, y=34..226) -->
+    <rect x="748" y="34" width="414" height="192" rx="14" fill="#090f1d" stroke="#1e293b" stroke-width="1.5"/>
+
+    <g clip-path="url(#wave-clip)">
+      <!-- Subtle horizontal grid -->
+      <line x1="748" y1="82" x2="1162" y2="82" stroke="#1e293b" stroke-width="1" stroke-opacity="0.7"/>
+      <line x1="748" y1="130" x2="1162" y2="130" stroke="#1e293b" stroke-width="1" stroke-opacity="0.85"/>
+      <line x1="748" y1="178" x2="1162" y2="178" stroke="#1e293b" stroke-width="1" stroke-opacity="0.7"/>
+
+      <!-- Animated harmonic waveforms -->
+      <path class="wave-a" d="M748 130 C790 88, 832 88, 874 130 C916 172, 958 172, 1000 130 C1042 88, 1084 88, 1126 130 C1144 148, 1154 148, 1162 138" fill="none" stroke="url(#wave-stroke)" stroke-width="2.2"/>
+      <path class="wave-b" d="M748 130 C784 166, 822 166, 860 130 C898 94, 936 94, 974 130 C1012 166, 1050 166, 1088 130 C1116 104, 1142 104, 1162 124" fill="none" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.6"/>
+
+      <!-- Concentric orbital rings centered at (955, 130) -->
+      <circle cx="955" cy="130" r="76" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+      <circle cx="955" cy="130" r="54" fill="none" stroke="#334155" stroke-width="1.1" stroke-dasharray="4 6"/>
+      <circle class="core-pulse" cx="955" cy="130" r="34" fill="#0f172a" stroke="#34d399" stroke-width="1.5" stroke-opacity="0.65"/>
+
+      <!-- Rotating outer orbit with nodes -->
+      <g class="orbit-cw">
+        <circle cx="955" cy="130" r="76" fill="none" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="28 96"/>
+        <circle cx="1031" cy="130" r="5" fill="#38bdf8"/>
+        <circle cx="879" cy="130" r="4" fill="#a78bfa"/>
+      </g>
+
+      <!-- Counter-rotating inner orbit with nodes -->
+      <g class="orbit-ccw">
+        <circle cx="955" cy="130" r="54" fill="none" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="20 70"/>
+        <circle cx="955" cy="76" r="4.5" fill="#34d399"/>
+        <circle cx="955" cy="184" r="3.5" fill="#fbbf24"/>
+      </g>
+
+      <!-- Center hub stat -->
+      <circle cx="955" cy="130" r="24" fill="#0b1120" stroke="#38bdf8" stroke-opacity="0.7" stroke-width="1.5"/>
+      <text x="955" y="135" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="800">31</text>
+
+      <!-- Corner telemetry labels -->
+      <text x="766" y="57" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">HOOKS · MOTION · AI</text>
+      <text x="1144" y="57" text-anchor="end" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">CI GREEN</text>
+      <text x="766" y="211" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">477+ unit &amp; browser tests</text>
+      <text x="1144" y="211" text-anchor="end" fill="#bae6fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">0 telemetry</text>
+    </g>
+  </g>
+</svg>

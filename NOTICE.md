@@ -1,8 +1,10 @@
 # Artwork credits
 
-The QR code in [the banner](banner.svg) comes from [Pressmark](https://github.com/InsolenceDev/pressmark), which uses [Project Nayuki’s QR Code generator](https://github.com/nayuki/QR-Code-generator). The wordmark uses [Archivo](https://github.com/Omnibus-Type/Archivo).
+The animated profile hero ([hero.svg](hero.svg)) is original vector artwork created for this profile.
 
-The tool charts use [Lucide](https://github.com/lucide-icons/lucide) icons. Their license follows.
+The QR code in [the legacy banner](banner.svg) comes from [Pressmark](https://github.com/InsolenceDev/pressmark), which uses [Project Nayuki’s QR Code generator](https://github.com/nayuki/QR-Code-generator). The wordmark uses [Archivo](https://github.com/Omnibus-Type/Archivo).
+
+The tool charts ([tools.svg](tools.svg) and [tools-mobile.svg](tools-mobile.svg)) use [Lucide](https://github.com/lucide-icons/lucide) icons. Their license follows.
 
 ```text
 ISC License
