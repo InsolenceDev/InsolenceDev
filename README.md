@@ -58,22 +58,22 @@
 
 | Tool | Lang | What it solves | Studio | Demo | Release |
 | --- | --- | --- | --- | --- | --- |
-| **[actshield](https://github.com/InsolenceDev/actshield)** | Rust | GitHub Actions SAST (12 rules) &amp; safe YAML auto-fixer | [Studio](https://insolencedev.github.io/actshield/) | [GIF](https://github.com/InsolenceDev/actshield/blob/main/docs/demo.gif) | [v0.1.0](https://github.com/InsolenceDev/actshield/releases/tag/v0.1.0) |
-| **[binshield](https://github.com/InsolenceDev/binshield)** | Rust | PE/ELF/Mach-O/WASM hardening, entropy &amp; release diff | [Studio](https://insolencedev.github.io/binshield/) | [GIF](https://github.com/InsolenceDev/binshield/blob/main/docs/demo.gif) | [v0.1.0](https://github.com/InsolenceDev/binshield/releases/tag/v0.1.0) |
-| **[miglock](https://github.com/InsolenceDev/miglock)** | Rust | PostgreSQL/MySQL/SQLite lock risk &amp; 3-phase SQL rewrites | [Studio](https://insolencedev.github.io/miglock/) | [GIF](https://github.com/InsolenceDev/miglock/blob/main/docs/demo.gif) | [v0.1.0](https://github.com/InsolenceDev/miglock/releases/tag/v0.1.0) |
-| **[hookguard](https://github.com/InsolenceDev/hookguard)** | Rust | Sub-ms `PreToolUse` safety hooks for Claude/Codex/Cursor | [Playground](https://insolencedev.github.io/hookguard/) | [GIF](https://github.com/InsolenceDev/hookguard/blob/main/docs/demo.gif) | [v0.1.0](https://github.com/InsolenceDev/hookguard/releases/tag/v0.1.0) |
-| **[envdrift](https://github.com/InsolenceDev/envdrift)** | Rust | `.env`, Docker Compose, CI &amp; code variable drift guard | [Matrix](https://insolencedev.github.io/envdrift/) | [GIF](https://github.com/InsolenceDev/envdrift/blob/main/docs/demo.gif) | [v0.1.0](https://github.com/InsolenceDev/envdrift/releases/tag/v0.1.0) |
-| **[ctxpack](https://github.com/InsolenceDev/ctxpack)** | Rust | Secret-safe LLM codebase packer &amp; skeleton compressor | [Explorer](https://insolencedev.github.io/ctxpack/) | [Preview](https://github.com/InsolenceDev/ctxpack/blob/main/docs/preview.png) | [v0.1.0](https://github.com/InsolenceDev/ctxpack/releases/tag/v0.1.0) |
+| **[actshield](https://github.com/InsolenceDev/actshield)** | Rust | GitHub Actions SAST (12 rules) &amp; YAML auto-fixer (11.57 ms p50) | [Studio](https://insolencedev.github.io/actshield/) | [GIF](https://github.com/InsolenceDev/actshield/blob/main/docs/demo.gif) | [v0.1.0](https://github.com/InsolenceDev/actshield/releases/tag/v0.1.0) |
+| **[binshield](https://github.com/InsolenceDev/binshield)** | Rust | PE/ELF/Mach-O/WASM hardening, entropy &amp; diff (9.65 ms p50) | [Studio](https://insolencedev.github.io/binshield/) | [GIF](https://github.com/InsolenceDev/binshield/blob/main/docs/demo.gif) | [v0.1.0](https://github.com/InsolenceDev/binshield/releases/tag/v0.1.0) |
+| **[miglock](https://github.com/InsolenceDev/miglock)** | Rust | PostgreSQL/MySQL/SQLite lock risk &amp; SQL rewrites (10.82 ms p50) | [Studio](https://insolencedev.github.io/miglock/) | [GIF](https://github.com/InsolenceDev/miglock/blob/main/docs/demo.gif) | [v0.1.0](https://github.com/InsolenceDev/miglock/releases/tag/v0.1.0) |
+| **[hookguard](https://github.com/InsolenceDev/hookguard)** | Rust | Sub-ms `PreToolUse` safety hooks for Claude/Codex/Cursor (113 µs/event) | [Playground](https://insolencedev.github.io/hookguard/) | [GIF](https://github.com/InsolenceDev/hookguard/blob/main/docs/demo.gif) | [v0.1.0](https://github.com/InsolenceDev/hookguard/releases/tag/v0.1.0) |
+| **[envdrift](https://github.com/InsolenceDev/envdrift)** | Rust | `.env`, Docker Compose, CI &amp; code drift guard (16.12 ms p50) | [Matrix](https://insolencedev.github.io/envdrift/) | [GIF](https://github.com/InsolenceDev/envdrift/blob/main/docs/demo.gif) | [v0.1.0](https://github.com/InsolenceDev/envdrift/releases/tag/v0.1.0) |
+| **[ctxpack](https://github.com/InsolenceDev/ctxpack)** | Rust | Secret-safe LLM codebase packer &amp; skeleton compressor (16.31 ms p50) | [Explorer](https://insolencedev.github.io/ctxpack/) | [GIF](https://github.com/InsolenceDev/ctxpack/blob/main/docs/demo.gif) | [v0.1.0](https://github.com/InsolenceDev/ctxpack/releases/tag/v0.1.0) |
 | **[kinetic-hooks](https://github.com/InsolenceDev/kinetic-hooks)** | TS | 10 RK4 spring, magnetic, 3D tilt &amp; gesture hooks | [Motion Lab](https://insolencedev.github.io/kinetic-hooks/) | [GIF](https://github.com/InsolenceDev/kinetic-hooks/blob/main/docs/demo.gif) | [v1.0.0](https://github.com/InsolenceDev/kinetic-hooks/releases/tag/v1.0.0) |
 | **[rulesmith](https://github.com/InsolenceDev/rulesmith)** | TS | 6-format AI rules &amp; 4-format MCP JSON↔TOML sync | [Studio](https://insolencedev.github.io/rulesmith/) | [GIF](https://github.com/InsolenceDev/rulesmith/blob/main/docs/demo.gif) | [v1.0.0](https://github.com/InsolenceDev/rulesmith/releases/tag/v1.0.0) |
 | **[gitpulse](https://github.com/InsolenceDev/gitpulse)** | TS | Parallel staged-file Git hooks runner &amp; CI Action | [Studio](https://insolencedev.github.io/gitpulse/) | [GIF](https://github.com/InsolenceDev/gitpulse/blob/main/docs/demo.gif) | [v1.0.0](https://github.com/InsolenceDev/gitpulse/releases/tag/v1.0.0) |
-| **[mcprobe](https://github.com/InsolenceDev/mcprobe)** | TS | MCP stdio/HTTP contract tester &amp; prompt-token auditor | [Inspector](https://insolencedev.github.io/mcprobe/) | [Preview](https://github.com/InsolenceDev/mcprobe/blob/main/docs/preview.png) | [v1.0.0](https://github.com/InsolenceDev/mcprobe/releases/tag/v1.0.0) |
-| **[promptdiff](https://github.com/InsolenceDev/promptdiff)** | Python | Semantic prompt diff, cache-prefix break &amp; conflict lint | [Studio](https://insolencedev.github.io/promptdiff/) | [GIF](https://github.com/InsolenceDev/promptdiff/blob/main/docs/demo.gif) | [v0.1.0](https://github.com/InsolenceDev/promptdiff/releases/tag/v0.1.0) |
-| **[Traceflame](https://github.com/InsolenceDev/traceflame)** | Python | Local Codex &amp; Claude Code cost flamegraph &amp; cache audit | [Flamegraph](https://insolencedev.github.io/traceflame/) | [Preview](https://github.com/InsolenceDev/traceflame/blob/main/docs/preview.png) | [v0.1.0](https://github.com/InsolenceDev/traceflame/releases/tag/v0.1.0) |
-| **[Streamstub](https://github.com/InsolenceDev/streamstub)** | JS | Local OpenAI SSE retry &amp; disconnect mock server | [Demo](https://insolencedev.github.io/streamstub/) | [Preview](https://github.com/InsolenceDev/streamstub/blob/main/docs/preview.png) | [v1.0.0](https://github.com/InsolenceDev/streamstub/releases/tag/v1.0.0) |
-| **[Evaldelta](https://github.com/InsolenceDev/evaldelta)** | JS | Compare Promptfoo/JSONL LLM eval runs for regressions | [Demo](https://insolencedev.github.io/evaldelta/) | [Preview](https://github.com/InsolenceDev/evaldelta/blob/main/docs/preview.png) | [v1.0.0](https://github.com/InsolenceDev/evaldelta/releases/tag/v1.0.0) |
-| **[Schemashift](https://github.com/InsolenceDev/schemashift)** | JS | OpenAPI breaking-change checker with exact source lines | [Demo](https://insolencedev.github.io/schemashift/) | [Preview](https://github.com/InsolenceDev/schemashift/blob/main/docs/preview.png) | [v1.0.0](https://github.com/InsolenceDev/schemashift/releases/tag/v1.0.0) |
-| **[Bundletrail](https://github.com/InsolenceDev/bundletrail)** | JS | esbuild metafile diff, import-chain blame &amp; CI budgets | [Demo](https://insolencedev.github.io/bundletrail/) | [Preview](https://github.com/InsolenceDev/bundletrail/blob/main/docs/preview.png) | [v1.0.0](https://github.com/InsolenceDev/bundletrail/releases/tag/v1.0.0) |
+| **[mcprobe](https://github.com/InsolenceDev/mcprobe)** | TS | MCP stdio/HTTP contract tester &amp; prompt-token auditor | [Inspector](https://insolencedev.github.io/mcprobe/) | [GIF](https://github.com/InsolenceDev/mcprobe/blob/main/docs/demo.gif) | [v1.0.0](https://github.com/InsolenceDev/mcprobe/releases/tag/v1.0.0) |
+| **[promptdiff](https://github.com/InsolenceDev/promptdiff)** | Python | Semantic prompt diff, cache-prefix break &amp; lint (78.6k tok/s) | [Studio](https://insolencedev.github.io/promptdiff/) | [GIF](https://github.com/InsolenceDev/promptdiff/blob/main/docs/demo.gif) | [v0.1.0](https://github.com/InsolenceDev/promptdiff/releases/tag/v0.1.0) |
+| **[Traceflame](https://github.com/InsolenceDev/traceflame)** | Python | Local Codex &amp; Claude Code cost flamegraph &amp; cache audit (1.99 ms p50) | [Flamegraph](https://insolencedev.github.io/traceflame/) | [GIF](https://github.com/InsolenceDev/traceflame/blob/main/docs/demo.gif) | [v0.1.0](https://github.com/InsolenceDev/traceflame/releases/tag/v0.1.0) |
+| **[Streamstub](https://github.com/InsolenceDev/streamstub)** | JS | Local OpenAI SSE retry &amp; disconnect mock server | [Demo](https://insolencedev.github.io/streamstub/) | [GIF](https://github.com/InsolenceDev/streamstub/blob/main/docs/demo.gif) | [v1.0.0](https://github.com/InsolenceDev/streamstub/releases/tag/v1.0.0) |
+| **[Evaldelta](https://github.com/InsolenceDev/evaldelta)** | JS | Compare Promptfoo/JSONL LLM eval runs for regressions | [Demo](https://insolencedev.github.io/evaldelta/) | [GIF](https://github.com/InsolenceDev/evaldelta/blob/main/docs/demo.gif) | [v1.0.0](https://github.com/InsolenceDev/evaldelta/releases/tag/v1.0.0) |
+| **[Schemashift](https://github.com/InsolenceDev/schemashift)** | JS | OpenAPI breaking-change checker with exact source lines | [Demo](https://insolencedev.github.io/schemashift/) | [GIF](https://github.com/InsolenceDev/schemashift/blob/main/docs/demo.gif) | [v1.0.0](https://github.com/InsolenceDev/schemashift/releases/tag/v1.0.0) |
+| **[Bundletrail](https://github.com/InsolenceDev/bundletrail)** | JS | esbuild metafile diff, import-chain blame &amp; CI budgets | [Demo](https://insolencedev.github.io/bundletrail/) | [GIF](https://github.com/InsolenceDev/bundletrail/blob/main/docs/demo.gif) | [v1.0.0](https://github.com/InsolenceDev/bundletrail/releases/tag/v1.0.0) |
 
 </details>
 
@@ -105,43 +105,43 @@ Each link opens a green GitHub Actions run (`actshield`, `binshield`, `ctxpack`,
 
 | App (tests) | Example verified check |
 | --- | --- |
-| [actshield (19, Rust)](https://github.com/InsolenceDev/actshield/actions/runs/53231748076) | 12-rule workflow audit, safe auto-fix diff and self-dogfooding |
+| [actshield (19, Rust)](https://github.com/InsolenceDev/actshield/actions/runs/53240951356) | 12-rule workflow audit, safe auto-fix diff and self-dogfooding |
 | [Billfold (8)](https://github.com/InsolenceDev/billfold/actions/runs/52600524423) | Page breaks in PDF invoices |
-| [binshield (17, Rust)](https://github.com/InsolenceDev/binshield/actions/runs/53232111034) | PE/ELF/Mach-O/WASM hardening, entropy and release regression diff |
+| [binshield (17, Rust)](https://github.com/InsolenceDev/binshield/actions/runs/53240961492) | PE/ELF/Mach-O/WASM hardening, entropy and release regression diff |
 | [Branchview (8)](https://github.com/InsolenceDev/branchview/actions/runs/52603894584) | Saving a single JSON value |
-| [Bundletrail (19)](https://github.com/InsolenceDev/bundletrail/actions/runs/52697576479) | Tracing a lazy import that became static |
+| [Bundletrail (19)](https://github.com/InsolenceDev/bundletrail/actions/runs/53241131321) | Tracing a lazy import that became static |
 | [Byteplot (15)](https://github.com/InsolenceDev/byteplot/actions/runs/52640712760) | Reopening a report offline |
 | [Chromatic Proof (9)](https://github.com/InsolenceDev/chromatic-proof/actions/runs/52640690064) | CSS export after a color fix |
-| [ctxpack (25, Rust)](https://github.com/InsolenceDev/ctxpack/actions/runs/52863079821) | Fitting a token budget by file priority |
+| [ctxpack (25, Rust)](https://github.com/InsolenceDev/ctxpack/actions/runs/53240983309) | Fitting a token budget by file priority |
 | [Cuecraft (10)](https://github.com/InsolenceDev/cuecraft/actions/runs/52603967791) | SRT and WebVTT downloads |
 | [Daybridge (11)](https://github.com/InsolenceDev/daybridge/actions/runs/52603928471) | Calendar times when clocks go back |
 | [Draftpick (9)](https://github.com/InsolenceDev/draftpick/actions/runs/52635212130) | Merged text in the saved file |
-| [envdrift (17, Rust)](https://github.com/InsolenceDev/envdrift/actions/runs/53224558692) | Polyglot `.env` drift, schema checks and secret redaction |
-| [Evaldelta (30)](https://github.com/InsolenceDev/evaldelta/actions/runs/52698841935) | Highlighting a change from 14 to 30 days |
+| [envdrift (17, Rust)](https://github.com/InsolenceDev/envdrift/actions/runs/53241001859) | Polyglot `.env` drift, schema checks and secret redaction |
+| [Evaldelta (30)](https://github.com/InsolenceDev/evaldelta/actions/runs/53241103530) | Highlighting a change from 14 to 30 days |
 | [Folioshift (11)](https://github.com/InsolenceDev/folioshift/actions/runs/52636277638) | File contents after renaming |
-| [gitpulse (10, TypeScript)](https://github.com/InsolenceDev/gitpulse/actions/runs/53223543139) | Parallel hook pipeline studio and axe-core checks |
-| [hookguard (30, Rust)](https://github.com/InsolenceDev/hookguard/actions/runs/53223400993) | 22/22 `PreToolUse` policy regression suite and SARIF export |
+| [gitpulse (10, TypeScript)](https://github.com/InsolenceDev/gitpulse/actions/runs/53241067152) | Parallel hook pipeline studio and axe-core checks |
+| [hookguard (30, Rust)](https://github.com/InsolenceDev/hookguard/actions/runs/53240994489) | 22/22 `PreToolUse` policy regression suite and SARIF export |
 | [Inklift (5)](https://github.com/InsolenceDev/inklift/actions/runs/52636295936) | Reading text from a crop |
 | [Keepone (16)](https://github.com/InsolenceDev/keepone/actions/runs/52635268617) | Nested folders in the ZIP |
-| [kinetic-hooks (20, TypeScript)](https://github.com/InsolenceDev/kinetic-hooks/actions/runs/53223515382) | Interactive RK4 Motion Lab and axe-core checks |
+| [kinetic-hooks (20, TypeScript)](https://github.com/InsolenceDev/kinetic-hooks/actions/runs/53241058173) | Interactive RK4 Motion Lab and axe-core checks |
 | [Leafbind (10)](https://github.com/InsolenceDev/leafbind/actions/runs/52640721776) | Text and page rotation in PDFs |
-| [mcprobe (16, TypeScript)](https://github.com/InsolenceDev/mcprobe/actions/runs/52863069058) | SARIF 2.1.0 export from the inspector |
-| [miglock (10, Rust)](https://github.com/InsolenceDev/miglock/actions/runs/53231785681) | Multi-dialect SQL lock detection and 3-phase zero-downtime rewrites |
+| [mcprobe (16, TypeScript)](https://github.com/InsolenceDev/mcprobe/actions/runs/53241044088) | SARIF 2.1.0 export from the inspector |
+| [miglock (10, Rust)](https://github.com/InsolenceDev/miglock/actions/runs/53240970753) | Multi-dialect SQL lock detection and 3-phase zero-downtime rewrites |
 | [Pixelhaul (10)](https://github.com/InsolenceDev/pixelhaul/actions/runs/52640737942) | Alpha after resizing |
 | [Pressmark (12)](https://github.com/InsolenceDev/pressmark/actions/runs/52640690591) | Decoding 100 QR labels across ten sheets |
-| [promptdiff (22, Python)](https://github.com/InsolenceDev/promptdiff/actions/runs/53223619410) | Zero-CDN Prompt Diff Studio headless Chrome DOM check |
+| [promptdiff (22, Python)](https://github.com/InsolenceDev/promptdiff/actions/runs/53241024692) | Zero-CDN Prompt Diff Studio headless Chrome DOM check |
 | [Promptloom (7)](https://github.com/InsolenceDev/promptloom/actions/runs/52599335953) | File order in saved prompts |
 | [Queryquay (8)](https://github.com/InsolenceDev/queryquay/actions/runs/52602764521) | 64-bit IDs in CSV exports |
 | [Rowshift (21)](https://github.com/InsolenceDev/rowshift/actions/runs/52640706507) | Keeping the key when swapping files |
-| [rulesmith (18, TypeScript)](https://github.com/InsolenceDev/rulesmith/actions/runs/53231814413) | Cross-agent Sync Studio, Codex TOML translation and axe-core checks |
-| [Schemashift (38)](https://github.com/InsolenceDev/schemashift/actions/runs/52699511610) | Preserving 64-bit IDs in JSON reports |
+| [rulesmith (18, TypeScript)](https://github.com/InsolenceDev/rulesmith/actions/runs/53241076439) | Cross-agent Sync Studio, Codex TOML translation and axe-core checks |
+| [Schemashift (38)](https://github.com/InsolenceDev/schemashift/actions/runs/53241115377) | Preserving 64-bit IDs in JSON reports |
 | [Spendline (9)](https://github.com/InsolenceDev/spendline/actions/runs/52599275431) | Saving a single month as CSV |
-| [Streamstub (22)](https://github.com/InsolenceDev/streamstub/actions/runs/52696072512) | Saving a retry fixture after HTTP 429 |
-| [Traceflame (21, Python)](https://github.com/InsolenceDev/traceflame/actions/runs/52863100319) | The turn 10 cache bust in the rendered report |
+| [Streamstub (22)](https://github.com/InsolenceDev/streamstub/actions/runs/53241088856) | Saving a retry fixture after HTTP 429 |
+| [Traceflame (21, Python)](https://github.com/InsolenceDev/traceflame/actions/runs/53241015535) | The turn 10 cache bust in the rendered report |
 | [Veilshot (10)](https://github.com/InsolenceDev/veilshot/actions/runs/52635298309) | Every pixel in a redacted PNG |
 | [Wavecut (18)](https://github.com/InsolenceDev/wavecut/actions/runs/52640722964) | Fades and gain across 48,000 samples |
 
-Directory verification: [run 53233237493](https://github.com/InsolenceDev/insolencedev.github.io/actions/runs/53233237493) (7 Node.js tests + Chrome checks across all 35 tools).
+Directory verification: [run 53241700526](https://github.com/InsolenceDev/insolencedev.github.io/actions/runs/53241700526) (7 Node.js tests + Chrome checks across all 35 tools).
 
 </details>
 
